@@ -168,6 +168,7 @@
 - \[[SIGIR24](https://dl.acm.org/doi/abs/10.1145/3626772.3657984)\] IR-RAG@ SIGIR24: Information Retrieval's Role in RAG Systems. `2024.07`
 
 ### Others (Benchmarks, etc.)
+- \[[arxiv](https://arxiv.org/abs/2612.30293)\] AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time? `2026.12`
 - \[[arxiv](https://arxiv.org/abs/2406.05794)\] RE-RAG: Improving Open-Domain QA Performance and Interpretability with Relevance Estimator in Retrieval-Augmented Generation. `2024.06`
 - \[[arxiv](https://arxiv.org/abs/2401.00396)\] RAGTruth: A Hallucination Corpus for Developing Trustworthy Retrieval-Augmented Language Models. `2024.05`
 - \[[ACL24](https://aclanthology.org/2024.acl-long.83/)\] WaterBench: Towards Holistic Evaluation of Watermarks for Large Language Models. `2024.08`
